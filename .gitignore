@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+mallet-2.0.8/
+mallet-2.0.8.zip
+tools/
+mallet_output/
+.DS_Store
+Thumbs.db
+*.zip
